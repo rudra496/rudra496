@@ -54,7 +54,7 @@ Description: AI Developer & Robotics/IoT Engineer building open-source tools —
 
 I'm a **4th-year Industrial & Production Engineering student** at **SUST** (Shahjalal University of Science and Technology), Sylhet, Bangladesh — building **open-source tools that solve real problems** at the intersection of **AI, embedded systems, and full-stack engineering**.
 
-From **SIIF 2026 Bronze Prize–winning [AquaTrap-AI](https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html)** (3rd among 535 teams across 35 countries in Seoul) and AI text humanization used by thousands worldwide to assistive robotics for the visually impaired, I create tools that are **free, accessible, and genuinely useful**. Currently serving as **Secretary of Projects & Planning at RoboSUST**, appointed as an official **Z.ai Global Campus Ambassador** (profiled in *Nosian Magazine*), and published researcher in Elsevier's *Journal of Ethnopharmacology* (Q1). Recognized as a **UPG Sustainability Leader** (with distinction) and **Rice360 Global Health Semifinalist**. I also write about AI industry trends on my [Substack](https://rudrasarker.substack.com).
+From **SIIF 2026 Bronze Prize–winning [AquaTrap-AI](https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html)** (3rd-category Bronze Prize among 535 inventions across 35 countries in Seoul) and AI text humanization used by thousands worldwide to assistive robotics for the visually impaired, I create tools that are **free, accessible, and genuinely useful**. Currently serving as **Secretary of Projects & Planning at RoboSUST**, appointed as an official **Z.ai Global Campus Ambassador** (profiled in *Nosian Magazine*), and published researcher in Elsevier's *Journal of Ethnopharmacology* (Q1). Recognized as a **UPG Sustainability Leader** (with distinction) and **Rice360 Global Health Semifinalist**. I also write about AI industry trends on my [Substack](https://rudrasarker.substack.com).
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=2000&color=58A6FF&width=520&center=true&lines=%F0%9F%8F%85+Secretary+of+Projects+%26+Planning+%40+RoboSUST;%F0%9F%A7%A0+AI+%7C+ML+%7C+Robotics+%7C+IoT;%F0%9F%92%BB+Full-Stack+Web+Developer;%F0%9F%8F%86+National+%26+International+Award+Winner;%F0%9F%8C%8D+Sylhet%2C+Bangladesh+%E2%86%92+Building+for+the+World" />
@@ -197,7 +197,7 @@ Multi-agent orchestration, GraphRAG, IDE integration. Runs 100% local with Ollam
 
 | Award | Organization |
 |:-----:|:-----------:|
-| **[Bronze Prize — Seoul International Invention Fair (SIIF) 2026](https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html)** (Project Lead, AquaTrap-AI; 3rd of 535 Teams / 35 Nations) | KIPA / MOIP / WIPO / IFIA (COEX Seoul) |
+| **[Bronze Prize — Seoul International Invention Fair (SIIF) 2026](https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html)** (Project Lead, AquaTrap-AI; Bronze Prize — 3rd Prize Category · 535 Inventions, 35 Nations) | KIPA / MOIP / WIPO / IFIA (COEX Seoul) |
 | Published Author — Elsevier Q1 (*Journal of Ethnopharmacology*) | Elsevier (PMID: 42636558) |
 | Official Global Campus Ambassador & Nosian Feature | Z.ai (GLM) / Nosian Magazine |
 | Global Semifinalist — Global Health Tech Design Competition | Rice360 Institute for Global Health |
