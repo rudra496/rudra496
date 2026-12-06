@@ -5,8 +5,7 @@ StealthHumanizer, EdgeBrain, DevRoadmaps, CodeVista, ScienceLab 3D, AI text huma
 developer roadmaps, code analysis, sign language smart glove, assistive technology, computer vision,
 TensorFlow, PyTorch, React, Next.js, TypeScript, Python, Arduino, ESP32, Raspberry Pi, SUST Bangladesh,
 Industrial Production Engineering, DEI Champion, open source contributor Bangladesh, Substack AI writer
-Description: AI Developer & Robotics/IoT Engineer building open-source tools — AI text humanizer, edge AI,
-developer roadmaps, code analysis, assistive tech. 4th-year IPE student at SUST, Bangladesh.
+Description: AI Developer & Robotics/IoT Engineer building open-source tools — SIIF 2026 Seoul Bronze Prize Project Lead (AquaTrap-AI), Elsevier Q1 author, AI text humanizer, edge AI, developer roadmaps, assistive tech. 4th-year IPE student at SUST, Bangladesh.
 -->
 
 <div align="center">
@@ -27,19 +26,22 @@ developer roadmaps, code analysis, assistive tech. 4th-year IPE student at SUST,
 <a href="https://github.com/sponsors/rudra496">
 <img src="https://img.shields.io/badge/Sponsor-Support_My_Work-ff69b4?style=for-the-badge&logo=github-sponsors&logoColor=white&labelColor=000" />
 </a>
+<a href="https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html">
+<img src="https://img.shields.io/badge/SIIF_2026_Seoul-Bronze_Prize-d97706?style=for-the-badge&logo=trophy&logoColor=white&labelColor=000" />
+</a>
 <a href="https://doi.org/10.1016/j.jep.2026.122316">
 <img src="https://img.shields.io/badge/Elsevier_Q1-Published_Author-00b894?style=for-the-badge&logo=sciencedirect&logoColor=white&labelColor=000" />
 </a>
-<a href="https://rudra496.github.io/site/blog/nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html">
+<a href="https://rudrasarker.is-a.dev/site/blog/nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html">
 <img src="https://img.shields.io/badge/Z.ai-Global_Ambassador-2563eb?style=for-the-badge&logo=globe&logoColor=white&labelColor=000" />
 </a>
-<a href="https://rudra496.github.io/site/#flagships">
+<a href="https://rudrasarker.is-a.dev/site/#flagships">
 <img src="https://img.shields.io/badge/CERN_Zenodo-10_DOIs-0284c7?style=for-the-badge&logo=open-access&logoColor=white&labelColor=000" />
 </a>
 
 <!-- TYPING ANIMATION -->
 <br/><br/>
-<a href="https://rudra496.github.io/site">
+<a href="https://rudrasarker.is-a.dev/site/">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&color=F73165&width=600&lines=AI+Developer+%7C+Robotics+%26+IoT+Engineer;4th+Year+IPE+%40+SUST%2C+Bangladesh;Secretary+of+Projects+%40+RoboSUST;DEI+Champion+%7C+Rice+University+%26+Rice360;UPG+Sustainability+Leader+%28Distinction%29;Building+the+future+with+open+source+%F0%9F%9A%80" alt="Rudra Sarker — AI Developer, Robotics & IoT Engineer, Open Source Contributor" />
 </a>
 
@@ -52,7 +54,7 @@ developer roadmaps, code analysis, assistive tech. 4th-year IPE student at SUST,
 
 I'm a **4th-year Industrial & Production Engineering student** at **SUST** (Shahjalal University of Science and Technology), Sylhet, Bangladesh — building **open-source tools that solve real problems** at the intersection of **AI, embedded systems, and full-stack engineering**.
 
-From AI text humanization used by thousands worldwide to assistive robotics for the visually impaired, I create tools that are **free, accessible, and genuinely useful**. Currently serving as **Secretary of Projects & Planning at RoboSUST**, appointed as an official **Z.ai Global Campus Ambassador** (profiled in *Nosian Magazine*), and published researcher in Elsevier's *Journal of Ethnopharmacology* (Q1). Recognized as a **UPG Sustainability Leader** (with distinction) and **Rice360 Global Health Semifinalist**. I also write about AI industry trends on my [Substack](https://rudrasarker.substack.com).
+From **SIIF 2026 Bronze Prize–winning [AquaTrap-AI](https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html)** (3rd among 535 teams across 35 countries in Seoul) and AI text humanization used by thousands worldwide to assistive robotics for the visually impaired, I create tools that are **free, accessible, and genuinely useful**. Currently serving as **Secretary of Projects & Planning at RoboSUST**, appointed as an official **Z.ai Global Campus Ambassador** (profiled in *Nosian Magazine*), and published researcher in Elsevier's *Journal of Ethnopharmacology* (Q1). Recognized as a **UPG Sustainability Leader** (with distinction) and **Rice360 Global Health Semifinalist**. I also write about AI industry trends on my [Substack](https://rudrasarker.substack.com).
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=2000&color=58A6FF&width=520&center=true&lines=%F0%9F%8F%85+Secretary+of+Projects+%26+Planning+%40+RoboSUST;%F0%9F%A7%A0+AI+%7C+ML+%7C+Robotics+%7C+IoT;%F0%9F%92%BB+Full-Stack+Web+Developer;%F0%9F%8F%86+National+%26+International+Award+Winner;%F0%9F%8C%8D+Sylhet%2C+Bangladesh+%E2%86%92+Building+for+the+World" />
@@ -195,6 +197,7 @@ Multi-agent orchestration, GraphRAG, IDE integration. Runs 100% local with Ollam
 
 | Award | Organization |
 |:-----:|:-----------:|
+| **[Bronze Prize — Seoul International Invention Fair (SIIF) 2026](https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html)** (Project Lead, AquaTrap-AI; 3rd of 535 Teams / 35 Nations) | KIPA / MOIP / WIPO / IFIA (COEX Seoul) |
 | Published Author — Elsevier Q1 (*Journal of Ethnopharmacology*) | Elsevier (PMID: 42636558) |
 | Official Global Campus Ambassador & Nosian Feature | Z.ai (GLM) / Nosian Magazine |
 | Global Semifinalist — Global Health Tech Design Competition | Rice360 Institute for Global Health |
@@ -257,12 +260,14 @@ Multi-agent orchestration, GraphRAG, IDE integration. Runs 100% local with Ollam
 <a href="https://devpost.com/rudrasarker"><img src="https://img.shields.io/badge/Devpost-rudrasarker-003E54?style=for-the-badge&logo=devpost&logoColor=white&color=4B3F26&labelColor=000" /></a>
 <a href="https://orcid.org/0009-0001-4545-0932"><img src="https://img.shields.io/badge/ORCID-0009--0001--4545--0932-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&color=A6CE39&labelColor=000" /></a>
 <a href="https://pubmed.ncbi.nlm.nih.gov/42636558/"><img src="https://img.shields.io/badge/PubMed-42636558-3253DC?style=for-the-badge&logo=pubmed&logoColor=white&color=3253DC&labelColor=000" /></a>
-<a href="https://rudra496.github.io/site/blog/nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html"><img src="https://img.shields.io/badge/Nosian_Press-Feature-7c3aed?style=for-the-badge&logo=read-the-docs&logoColor=white&color=7c3aed&labelColor=000" /></a>
+<a href="https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html"><img src="https://img.shields.io/badge/SIIF_2026-Seoul_Bronze_Medal-d97706?style=for-the-badge&logo=trophy&logoColor=white&color=d97706&labelColor=000" /></a>
+<a href="https://rudrasarker.is-a.dev/site/blog/nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html"><img src="https://img.shields.io/badge/Nosian_Press-Feature-7c3aed?style=for-the-badge&logo=read-the-docs&logoColor=white&color=7c3aed&labelColor=000" /></a>
 <a href="https://www.researchgate.net/profile/Rudra-Sarker-3"><img src="https://img.shields.io/badge/ResearchGate-Rudra_Sarker-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white&color=00CCBB&labelColor=000" /></a>
 <a href="https://www.instagram.com/rudra_sarker_369"><img src="https://img.shields.io/badge/Instagram-@rudra_sarker_369-E4405F?style=for-the-badge&logo=instagram&logoColor=white&color=E4405F&labelColor=000" /></a>
 <a href="https://www.facebook.com/rudrasarker130"><img src="https://img.shields.io/badge/Facebook-rudrasarker130-1877F2?style=for-the-badge&logo=facebook&logoColor=white&color=1877F2&labelColor=000" /></a>
 <a href="mailto:rudrasarker130@gmail.com"><img src="https://img.shields.io/badge/Email-rudrasarker130@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&color=EA4335&labelColor=000" /></a>
-<a href="https://rudra496.github.io/site"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-4285F4?style=for-the-badge&logo=firefox-browser&logoColor=white&color=4285F4&labelColor=000" /></a>
+<a href="https://rudrasarker.is-a.dev/site/"><img src="https://img.shields.io/badge/Portfolio_v1-Visit_Site-4285F4?style=for-the-badge&logo=firefox-browser&logoColor=white&color=4285F4&labelColor=000" /></a>
+<a href="https://rudrasarker.is-a.dev/site2/"><img src="https://img.shields.io/badge/Portfolio_v2-Visit_Site2-0ea5e9?style=for-the-badge&logo=firefox-browser&logoColor=white&color=0ea5e9&labelColor=000" /></a>
 
 </div>
 
@@ -309,6 +314,6 @@ If any of my projects helped you, here's how you can support:
 
 <div align="center">
 
-**[⭐ Star my repos](https://github.com/rudra496?tab=repositories) · [👤 Follow me](https://github.com/rudra496?tab=followers) · [🌐 Portfolio](https://rudra496.github.io/site) · [🐦 Twitter](https://twitter.com/Rudra496) · [💼 LinkedIn](https://linkedin.com/in/rudrasarker) · [📰 Substack](https://rudrasarker.substack.com)**
+**[⭐ Star my repos](https://github.com/rudra496?tab=repositories) · [👤 Follow me](https://github.com/rudra496?tab=followers) · [🌐 Portfolio](https://rudrasarker.is-a.dev/site/) · [🚀 Portfolio v2](https://rudrasarker.is-a.dev/site2/) · [🐦 Twitter](https://twitter.com/Rudra496) · [💼 LinkedIn](https://linkedin.com/in/rudrasarker) · [📰 Substack](https://rudrasarker.substack.com)**
 
 </div>
