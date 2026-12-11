@@ -254,7 +254,7 @@ Multi-agent orchestration, GraphRAG, IDE integration. Runs 100% local with Ollam
 <a href="https://github.com/rudra496"><img src="https://img.shields.io/badge/GitHub-rudra496-181717?style=for-the-badge&logo=github&logoColor=white&color=ff6b6b&labelColor=000" /></a>
 <a href="https://www.linkedin.com/in/rudrasarker"><img src="https://img.shields.io/badge/LinkedIn-Rudra_Sarker-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&color=0A66C2&labelColor=000" /></a>
 <a href="https://x.com/Rudra496"><img src="https://img.shields.io/badge/X-@Rudra496-000000?style=for-the-badge&logo=x&logoColor=white&color=ffffff&labelColor=000" /></a>
-<a href="https://www.youtube.com/@rudrasarker9732"><img src="https://img.shields.io/badge/YouTube-@rudrasarker9732-FF0000?style=for-the-badge&logo=youtube&logoColor=white&color=FF0000&labelColor=000" /></a>
+<a href="https://www.youtube.com/@rudrasarker496"><img src="https://img.shields.io/badge/YouTube-@rudrasarker496-FF0000?style=for-the-badge&logo=youtube&logoColor=white&color=FF0000&labelColor=000" /></a>
 <a href="https://rudrasarker.substack.com"><img src="https://img.shields.io/badge/Substack-Rudra_Sarker-FF6719?style=for-the-badge&logo=substack&logoColor=white&color=FF6719&labelColor=000" /></a>
 <a href="https://dev.to/rudra_sarker"><img src="https://img.shields.io/badge/DEV.to-rudra_sarker-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white&color=00D9FF&labelColor=000" /></a>
 <a href="https://devpost.com/rudrasarker"><img src="https://img.shields.io/badge/Devpost-rudrasarker-003E54?style=for-the-badge&logo=devpost&logoColor=white&color=4B3F26&labelColor=000" /></a>
