@@ -23,8 +23,8 @@ Description: AI Developer & Robotics/IoT Engineer building open-source tools —
 <img src="https://komarev.com/ghpvc/?username=rudra496&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
 <img src="https://img.shields.io/badge/Focus-AI%2C_Robotics%2C_IoT-ff9f43?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=000" />
 <img src="https://img.shields.io/badge/Open_Source-Active-2ecc71?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=000" />
-<a href="https://github.com/sponsors/rudra496">
-<img src="https://img.shields.io/badge/Sponsor-Support_My_Work-ff69b4?style=for-the-badge&logo=github-sponsors&logoColor=white&labelColor=000" />
+<a href="https://rudrasarker.is-a.dev/site/contact.html#collaborate">
+<img src="https://img.shields.io/badge/Sponsor_%2F_Collaborate-Contact_Me-ff69b4?style=for-the-badge&logo=handshake&logoColor=white&labelColor=000" />
 </a>
 <a href="https://rudrasarker.is-a.dev/site/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html">
 <img src="https://img.shields.io/badge/SIIF_2026_Seoul-Bronze_Prize-d97706?style=for-the-badge&logo=trophy&logoColor=white&labelColor=000" />
@@ -84,7 +84,7 @@ From **SIIF 2026 Bronze Prize–winning [AquaTrap-AI](https://rudrasarker.is-a.d
 
 <table>
 <tr>
-<td width="100%" colspan="2">
+<td width="50%">
 ### [StealthHumanizer](https://stealthhumanizer.vercel.app/)
 **Free AI text humanizer — no login, no limits**
 
@@ -98,6 +98,21 @@ From **SIIF 2026 Bronze Prize–winning [AquaTrap-AI](https://rudrasarker.is-a.d
 </td>
 <td width="50%">
 
+### [SightlineAI](https://rudrasarker.is-a.dev/sightlineai/)
+**AI smart glasses & assistive navigation for the blind**
+
+Real-time scene understanding, OCR, obstacle awareness, and text-to-speech guidance built with FastAPI, Gemini & Qwen. Open-source accessibility tech with Zenodo DOI.
+
+`Python` `FastAPI` `Computer Vision` `Assistive AI`
+
+[![Stars](https://img.shields.io/github/stars/rudra496/sightlineai?style=for-the-badge&logo=github&color=ff6b6b&labelColor=000)](https://github.com/rudra496/sightlineai)
+[![Live](https://img.shields.io/badge/Try_Live-black?style=for-the-badge&logo=githubpages&color=2ecc71&labelColor=000)](https://rudrasarker.is-a.dev/sightlineai/)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 ### [ScienceLab 3D](https://sciencelab-two.vercel.app/)
 **Interactive 3D STEM lab — 40+ virtual experiments**
 
@@ -109,8 +124,6 @@ Learn science by doing. Physics, chemistry & biology experiments right in your b
 [![Live](https://img.shields.io/badge/Try_Live-black?style=for-the-badge&logo=vercel&color=2ecc71&labelColor=000)](https://sciencelab-two.vercel.app)
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 ### [DevRoadmaps](https://rudra496.github.io/devroadmaps)
@@ -121,9 +134,11 @@ Full-stack, DevOps, AI/ML, and 14 more career paths with PWA support and certifi
 `JavaScript` `PWA` `Education` `Hacktoberfest`
 
 [![Stars](https://img.shields.io/github/stars/rudra496/devroadmaps?style=for-the-badge&logo=github&color=ff6b6b&labelColor=000)](https://github.com/rudra496/devroadmaps)
-[![Live](https://img.shields.io/badge/Try_Live-black?style=for-the-badge&logo=vercel&color=2ecc71&labelColor=000)](https://rudra496.github.io/devroadmaps)
+[![Live](https://img.shields.io/badge/Try_Live-black?style=for-the-badge&logo=githubpages&color=2ecc71&labelColor=000)](https://rudra496.github.io/devroadmaps)
 
 </td>
+</tr>
+<tr>
 <td width="50%">
 
 ### [EdgeBrain](https://github.com/rudra496/EdgeBrain)
@@ -137,8 +152,6 @@ Autonomous real-world decision systems that run entirely on-device. Sub-100ms la
 [![Docs](https://img.shields.io/badge/Docs-Read-black?style=for-the-badge&logo=readthedocs&color=58A6FF&labelColor=000)](https://github.com/rudra496/EdgeBrain)
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 ### [CNC Simulator Pro](https://rudra496.github.io/cnc/)
@@ -149,10 +162,12 @@ Real-time 3D machining, G/M-code animation, DRO control bar, feeds & speeds calc
 `Next.js` `Three.js` `CAD/CAM` `Manufacturing`
 
 [![Stars](https://img.shields.io/github/stars/rudra496/cnc?style=for-the-badge&logo=github&color=ff6b6b&labelColor=000)](https://github.com/rudra496/cnc)
-[![Live](https://img.shields.io/badge/Try_Live-black?style=for-the-badge&logo=vercel&color=2ecc71&labelColor=000)](https://rudra496.github.io/cnc/)
+[![Live](https://img.shields.io/badge/Try_Live-black?style=for-the-badge&logo=githubpages&color=2ecc71&labelColor=000)](https://rudra496.github.io/cnc/)
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="100%" colspan="2">
 
 ### [Nexus Agent](https://github.com/rudra496/nexus-agent)
 **Zero-config, self-evolving local AI agent framework**
@@ -177,7 +192,7 @@ Multi-agent orchestration, GraphRAG, IDE integration. Runs 100% local with Ollam
 | [**CodeVista**](https://github.com/rudra496/codevista) | AI-powered code analysis & visualization — dependency graphs, security audits | ![Stars](https://img.shields.io/github/stars/rudra496/codevista?style=social) |
 | [**AI Code Trust Validator**](https://github.com/rudra496/ai-code-trust-validator) | Security scanner for AI-generated code — detect vulnerabilities & hallucinations | ![Stars](https://img.shields.io/github/stars/rudra496/ai-code-trust-validator?style=social) |
 | [**WorldSim AI**](https://github.com/rudra496/worldsim-ai) | AI-powered world simulation engine for research, gaming & creative storytelling | ![Stars](https://img.shields.io/github/stars/rudra496/worldsim-ai?style=social) |
-| [**SightlineAI**](https://rudra496.github.io/sightlineai) | AI smart glasses for the blind — real-time object detection & navigation | ![Stars](https://img.shields.io/github/stars/rudra496/sightlineai?style=social) |
+| [**SightlineAI**](https://rudrasarker.is-a.dev/sightlineai/) | AI smart glasses for the blind — real-time object detection & navigation | ![Stars](https://img.shields.io/github/stars/rudra496/sightlineai?style=social) |
 | [**TermMind**](https://github.com/rudra496/termmind) | Terminal AI assistant — 7 providers, 40+ commands, works with local models | ![Stars](https://img.shields.io/github/stars/rudra496/termmind?style=social) |
 | [**SignLanguage Dataset Hub**](https://github.com/rudra496/SignLanguage-Dataset-Hub) | Curated sign language datasets for ML — ASL, BSL & more | ![Stars](https://img.shields.io/github/stars/rudra496/SignLanguage-Dataset-Hub?style=social) |
 | [**TrafficStudyGo**](https://github.com/rudra496/TrafficStudyGo) | High-performance traffic simulation in Go — real-time flow modeling | ![Stars](https://img.shields.io/github/stars/rudra496/TrafficStudyGo?style=social) |
@@ -288,7 +303,7 @@ If any of my projects helped you, here's how you can support:
 1. **⭐ Star** the repos you find useful — it helps others discover them
 2. **🍴 Fork & Contribute** — all repos welcome PRs (look for `good first issue` labels!)
 3. **📢 Share** with your network — posts, blogs, university groups
-4. **❤️ Sponsor** — [GitHub Sponsors](https://github.com/sponsors/rudra496)
+4. **🤝 Sponsor / Collaborate** — [Brand Partnerships, Hardware Reviews & Media Kit](https://rudrasarker.is-a.dev/site/contact.html#collaborate)
 5. **📰 Read** my [Substack](https://rudrasarker.substack.com) — AI industry analysis & tech insights
 6. **👤 Follow** [@rudra496](https://github.com/rudra496) for updates
 
